@@ -1,0 +1,1 @@
+Direct Moshier conjunction records: 2487; UTC coverage 1900–2100; other ranges use interpolation. Consecutive spacing and JS syntax checked. No independent validation.

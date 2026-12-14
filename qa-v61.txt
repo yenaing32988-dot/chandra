@@ -1,0 +1,6 @@
+Conjunction estimates, UTC sample years; internal phase residual <0.00001 degrees, not astronomical accuracy.
+1 13
+100 12
+2026 12
+3500 12
+JS and SW syntax passed; ingress data unchanged. Browser tests pending.

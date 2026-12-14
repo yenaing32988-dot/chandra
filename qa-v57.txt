@@ -1,0 +1,9 @@
+V57.0
+Unchanged ingress payload. JS and SW syntax PASS.
+Fixed stale selection after invalid date; restored live refresh on resume.
+1 13
+100 18
+2026 14
+3500 12
+PASS annual, overlaps, boundary, alerts
+Browser/iPhone, storage UI, offline and independent astronomy not tested.

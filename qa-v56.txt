@@ -1,0 +1,1 @@
+V56: time helper tests passed (5 zones, 3 years, invalid date, DST gap, screenshot countdown). JS and SW syntax passed. Ingress data unchanged SHA256 8b54f17bfcaac95113e175bcfd570ada6406184531d80a03a4d46e65105b2f45. Independent astronomical validation and device tests pending. DST repeated hour not explicitly disambiguated.

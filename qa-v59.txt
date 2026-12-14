@@ -1,0 +1,1 @@
+V59: approximate linear interpolation within ingress intervals; not true ephemeris longitude. Synthetic boundary tests and JS syntax passed. Ingress payload unchanged. iPhone tests pending.

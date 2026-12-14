@@ -1,0 +1,1 @@
+Backup JSON validation: 5 tests passed. Original ingress data identical. JS and SW syntax passed. Browser export/import and iPhone tests pending. Merge by ID, maximum 200 charts.

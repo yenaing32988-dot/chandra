@@ -1,0 +1,26 @@
+{
+  "years": [
+    1900,
+    2000,
+    2026,
+    2050
+  ],
+  "reference": "Swiss Ephemeris Moshier Lahiri direct longitude roots; not independent software",
+  "absolute_error_seconds": {
+    "sun_ingress": {
+      "count": 48,
+      "mean": 0.118,
+      "max": 0.204
+    },
+    "moon_ingress": {
+      "count": 642,
+      "mean": 0.079,
+      "max": 0.165
+    },
+    "conjunction": {
+      "count": 50,
+      "mean": 59.765,
+      "max": 137.223
+    }
+  }
+}
