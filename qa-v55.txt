@@ -1,0 +1,1 @@
+Packed data unchanged; positive time deltas; JS and SW syntax passed. Failed calculation clears selectedTime to prevent saving invalid chart. Browser navigation blocked by administrator; runtime and offline tests pending.

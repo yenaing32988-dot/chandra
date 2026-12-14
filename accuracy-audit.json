@@ -1,0 +1,25 @@
+{
+  "method": "Every 97th ingress plus final record, Swiss Ephemeris recalculation, Moshier before 3000 and Swiss file request thereafter; not independent validation. Residual converted to seconds using instantaneous angular speed.",
+  "results": [
+    {
+      "body": "Sun",
+      "records": 42002,
+      "sample": 434,
+      "max_seconds": 0.20280598921456278,
+      "median_seconds": 0.0002896743619290359,
+      "over_60_seconds": 0,
+      "min_gap_days": 29.396850416666666,
+      "max_gap_days": 31.50613232638889
+    },
+    {
+      "body": "Moon",
+      "records": 561507,
+      "sample": 5790,
+      "max_seconds": 5.7640330417486,
+      "median_seconds": 0.00026605312829032404,
+      "over_60_seconds": 0,
+      "min_gap_days": 1.9522131597222223,
+      "max_gap_days": 2.5476661458333334
+    }
+  ]
+}
